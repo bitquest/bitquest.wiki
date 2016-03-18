@@ -1,1 +1,1 @@
-Welcome to the bitquest wiki!
+Welcome to the Github BitQuest wiki!

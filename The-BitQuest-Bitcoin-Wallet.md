@@ -7,6 +7,8 @@ Bitcoin in BitQuest is measured in Bits, that's 1,000,000 of a Bitcoin (1BTC)
 /transfer command
 ------------------
 Usage: /transfer \<amount\> \<address or player\>
+
+
 After using this command the amount specified will be subtracted from your wallet and send to a Bitcoin address or player you specified.
 
 Example:

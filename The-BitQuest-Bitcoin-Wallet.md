@@ -10,4 +10,6 @@ Usage: /transfer <amount> <address or player>
 After using this command the amount specified will be subtracted from your wallet and send to a Bitcoin address or player you specified.
 
 Example:
-        /transfer 100 1BiWdDaHChaKTcNXWs3nxPRcxb6CHM5h2u
+````
+/transfer 100 1BiWdDaHChaKTcNXWs3nxPRcxb6CHM5h2u
+````

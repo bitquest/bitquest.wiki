@@ -4,7 +4,6 @@ Soon you'll be learning all about BitQuest here, but this is a work in progress.
 Getting started
 ---------
 
-* [[Rules of the Server]]
 * [[The BitQuest Bitcoin Wallet]]
 * [[Owning Land]]
 * [[The Market]]

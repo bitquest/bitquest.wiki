@@ -8,3 +8,4 @@ Getting started
 * [[Owning Land]]
 * [[The Market]]
 * [[Levels and Experience]]
+* [[Loot]]

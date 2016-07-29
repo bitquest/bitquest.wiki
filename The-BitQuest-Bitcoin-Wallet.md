@@ -15,3 +15,7 @@ Example:
 ````
 /transfer 100 1BiWdDaHChaKTcNXWs3nxPRcxb6CHM5h2u
 ````
+
+/wallet command
+-------------------
+This command will display your Bitcoin Address, your balance and a link to blockchain.info so you can check your transactions.

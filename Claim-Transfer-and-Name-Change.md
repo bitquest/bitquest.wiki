@@ -15,12 +15,12 @@ Since Many people may have alts, it may be helpful to transfer land claims:
 * Do not forget to put SPACES before, or after, using a LINEBREAK¹
 * "^" at end of the last word.
 * NOTE: A LINEBREAK is not counted as a SPACE. A LINEBREAK is when you press enter to go to next line:
-* "^This is a "
-* "long name for"
-* " my claimed land^"
-* --- [This is a long name for my claimed land]
-* versus
-* "^This is a"
-* "long name for"
-* "my claimed land^"
-* --- [This is along name formy claimed land]
+`"^This is a "`
+`"long name for"`
+`" my claimed land^"`
+`--- [This is a long name for my claimed land]`
+`versus`
+`"^This is a"`
+`"long name for"`
+`"my claimed land^"`
+`--- [This is along name formy claimed land]`

@@ -19,9 +19,12 @@ Since Many people may have alts, it may be helpful to transfer land claims:
 `"^This is a "`
 `"long name for"`
 `" my claimed land^"`
+
 `--- [This is a long name for my claimed land]`
+
 `versus`
 `"^This is a"`
 `"long name for"`
 `"my claimed land^"`
+
 `--- [This is along name formy claimed land]`

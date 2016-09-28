@@ -9,3 +9,4 @@ Getting started
 * [[The Market]]
 * [[Levels and Experience]]
 * [[Loot]]
+* [[Claim Transfer and Name Change]]

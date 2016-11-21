@@ -13,4 +13,4 @@ Getting started
 
 Developing BitQuest
 -----------
-* [[]]
+* [[Setting up a development environment with ubuntu & intelliJ]]

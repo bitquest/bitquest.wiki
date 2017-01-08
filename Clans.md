@@ -31,3 +31,10 @@ Kick player from clan
 /clan kick <player nickname>
 ```
 Removes player from clan instantly. Any clan member can kick others.
+
+Leave your clan
+-----------------
+```
+/clan leave
+```
+You leave your current clan and free to join/create another one.

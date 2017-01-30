@@ -13,7 +13,7 @@ After using this command the amount specified will be subtracted from your walle
 
 Example:
 ````
-/transfer 100 1BiWdDaHChaKTcNXWs3nxPRcxb6CHM5h2u
+/transfer 200 1BiWdDaHChaKTcNXWs3nxPRcxb6CHM5h2u
 ````
 
 /wallet command

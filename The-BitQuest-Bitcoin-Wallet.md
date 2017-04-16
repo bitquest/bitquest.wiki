@@ -33,4 +33,4 @@ Example:
 
 /wallet command
 -------------------
-This command will display your Bitcoin Address, your balance and a link to your wallet on blockcypher.
+This command will display your Bitcoin Address, your balance and a link to your wallet on Blockcypher. Although, since player wallets are HD in order to avoid miner fees, the amount displayed by Blockcypher will not be accurate.

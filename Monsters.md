@@ -1,3 +1,4 @@
+# Monsters
 BitQuest spawns monsters for players to kill in order to level up and get bits.
 
 Spawning

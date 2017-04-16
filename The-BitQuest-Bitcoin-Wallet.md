@@ -1,20 +1,35 @@
-Every BitQuest wallet is a standard [[Bitcoin]] address. You can look up your balance in the server HUD or also in the Blockchain.
+Every BitQuest wallet is an [[HD Bitcoin Wallet]] address. You can see your balance by checking the in-game HUD, or by using the /wallet command.
 
-You can deposit Bitcoin in the address shown when you join the server, and it will show up 1 minute later in your balance. You can spend that money in [[the market|The Market]], [[land|Owning Land]] or make a transfer.
+You can deposit Bitcoin in the address shown when you join the server, and it will, after several minutes of processing, show the deposited Bitcoin in your balance. You can spend that money in [[the market|The Market]], [[land|Owning Land]] or make a transfer.
 
-Bitcoin in BitQuest is measured in Bits, that's 1,000,000 of a Bitcoin (1BTC)
+In BitQuest, Bitcoin is measured in Bits, that's 1,000,000 of a Bitcoin (1BTC)
 
 /transfer command
 ------------------
-Usage: /transfer \<amount\> \<address or player\>
+Usage: /transfer \<amount\> \<address\>
 
+This command will transfer the specified amount from your wallet to the specified wallet address.
 
-After using this command the amount specified will be subtracted from your wallet and send to a Bitcoin address or player you specified.
+Note that transferring Bitcoin to a wallet that isn't managed by BitQuest will result in a miner's fee. Miner's fees can vary, but they are typically a couple hundred bits. To keep players from abusing this command by transferring amounts that are too small, the minimum amount of bits a player can transfer to an external wallet is 2000 bits.
 
 Example:
 ````
-/transfer 200 1BiWdDaHChaKTcNXWs3nxPRcxb6CHM5h2u
+/transfer 10000 1BiWdDaHChaKTcNXWs3nxPRcxb6CHM5h2u
 ````
+
+/send command
+------------------
+Usage: /send \<amount\> \<player\>
+
+This command will transfer the specified amount from your wallet to the specified player's wallet.
+
+Using /send to transfer Bitcoin to another player allows BitQuest to manage the transaction locally. In this situation, there will be no miner's fees, and you can send or receive any amount of Bitcoin.
+
+Example:
+````
+/send 1 Xeyler
+````
+
 
 /wallet command
 -------------------

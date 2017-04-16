@@ -33,4 +33,4 @@ Example:
 
 /wallet command
 -------------------
-This command will display your Bitcoin Address, your balance and a link to blockchain.info so you can check your transactions.
+This command will display your Bitcoin Address, your balance and a link to your wallet on blockcypher.

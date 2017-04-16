@@ -1,8 +1,7 @@
-# Monsters
-BitQuest spawns monsters for players to kill in order to level up and get bits.
+BitQuest spawns monsters for players to kill in order to level up and get bits. 
 
-Spawning
+Entities that are considered monsters include Blazes, Cave Spiders, Creepers, Elder Guardians, Endermen, Endermites, Evokers, Giants, Guardians, Husks, Pig Zombies, Silverfish, Skeletons, Spiders, Strays, Vexes, Vindicators, Witches, Withers, Wither Skeletons, Zombies, and Zombie Villagers.
 
-Levels
+## Spawning
 
-Blaze, Cave Spider, Creeper, Elder Guardian, Enderman, Endermite, Evoker, Giant, Guardian, Husk, Pig Zombie, Silverfish, Skeleton, Spider, Stray, Vex, Vindicator, Witch, Wither, Wither Skeleton, Zombie, Zombie Villager
+## Killing

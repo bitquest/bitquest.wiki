@@ -5,6 +5,9 @@ Entities that are considered monsters include [Blazes](http://minecraft.gamepedi
 ## Spawning
 Monsters spawn in the [overworld](http://minecraft.gamepedia.com/The_Overworld) and the [nether](http://minecraft.gamepedia.com/The_Nether). Although, monsters will not spawn on claimed land. To mitigate monster farms, monsters won't be spawned by [monster spawners](http://minecraft.gamepedia.com/Monster_Spawner) either.
 
+Armor & Potion Effects
+
+## Monster Levels
 The level of a spawned monster depends on the distance between the monster's spawn location of the and the players' spawn location.
 
 In the overworld, monsters can be from level 1 to level 32(inclusive). At the players' spawn point, monsters can be from level 1 to 16. With each 128 blocks that a monster's spawn point is away from the players' spawn point, 1 level is added to the maximum potential level until it reaches level 32.

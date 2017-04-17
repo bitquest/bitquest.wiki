@@ -14,9 +14,7 @@ In the overworld, monsters can be from level 1 to level 32(inclusive). At the pl
 
 Similarly, in the nether, monsters can be from level 17 to level 64(inclusive). At the players' nether spawn point, monsters can be from level 17 to 32. With each 128 blocks that a monster's spawn point is away from the players' nether spawn point, 1 level is added to the maximum potential level until it reaches level 64.
 
-## Killing
-
-When a monster's level is higher, it's harder to kill.
+Keep in mind that when a monster's level is higher, it's harder to kill.
 
 ## Killing Monsters for Loot
 Monsters can be killed in any way that monsters can be killed in vanilla Minecraft. However, BitQuest only gives out loot or changes a player's level when a monster is killed with a melee attack.

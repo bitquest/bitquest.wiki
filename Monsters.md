@@ -3,9 +3,13 @@ BitQuest spawns monsters for players to kill in order to level up and get bits.
 Entities that are considered monsters include [Blazes](http://minecraft.gamepedia.com/Blaze), [Cave Spiders](http://minecraft.gamepedia.com/Cave_Spider), [Creepers](http://minecraft.gamepedia.com/Creeper), [Elder Guardians](http://minecraft.gamepedia.com/Elder_Guardian), [Endermen](http://minecraft.gamepedia.com/Enderman), [Endermites](http://minecraft.gamepedia.com/Endermite), [Evokers](http://minecraft.gamepedia.com/Evoker), [Giants](http://minecraft.gamepedia.com/Giant), [Guardians](http://minecraft.gamepedia.com/Guardian), [Husks](http://minecraft.gamepedia.com/Zombie#Husks), [Pig Zombies](http://minecraft.gamepedia.com/Zombie_Pigman), [Silverfish](http://minecraft.gamepedia.com/Silverfish), [Skeletons](http://minecraft.gamepedia.com/Skeleton), [Spiders](http://minecraft.gamepedia.com/Spider), [Strays](http://minecraft.gamepedia.com/Skeleton#Stray), [Vexes](http://minecraft.gamepedia.com/Vex), [Vindicators](http://minecraft.gamepedia.com/Vindicator), [Witches](http://minecraft.gamepedia.com/Witch), [Withers](http://minecraft.gamepedia.com/Wither), [Wither Skeletons](http://minecraft.gamepedia.com/Wither_Skeleton), [Zombies](http://minecraft.gamepedia.com/Zombie), and [Zombie Villagers](http://minecraft.gamepedia.com/Zombie#Zombie_villagers).
 
 ## Spawning
-Monsters spawn in the [overworld]() and the [nether](). Although, monsters will not spawn on claimed land. To mitigate monster farms, monsters won't be spawned by [monster spawners]() either.
+Monsters spawn in the [overworld](http://minecraft.gamepedia.com/The_Overworld) and the [nether](http://minecraft.gamepedia.com/The_Nether). Although, monsters will not spawn on claimed land. To mitigate monster farms, monsters won't be spawned by [monster spawners](http://minecraft.gamepedia.com/Monster_Spawner) either.
 
-The level of a spawned monster 
+The level of a spawned monster depends on the distance between the monster's spawn location of the and the players' spawn location.
+
+In the overworld, monsters can be from level 1 to level 32(inclusive). At the players' spawn point, monsters can be from level 1 to 16. With each 128 blocks that a monster's spawn point is away from the players' spawn point, 1 level is added to the maximum potential level until it reaches level 32.
+
+Similarly, in the nether, monsters can be from level 17 to level 64(inclusive). At the players' nether spawn point, monsters can be from level 17 to 32. With each 128 blocks that a monster's spawn point is away from the players' nether spawn point, 1 level is added to the maximum potential level until it reaches level 64.
 
 ## Killing
 Monsters can be killed in any way that monsters can be killed in vanilla Minecraft. However, BitQuest only gives out loot or changes a player's level when a monster is killed with a melee attack.

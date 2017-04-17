@@ -7,6 +7,7 @@ Getting started
 * [[The BitQuest Bitcoin Wallet]]
 * [[Owning Land]]
 * [[The Market]]
+* [[Monsters]]
 * [[Levels and Experience]]
 * [[Loot]]
 * [[Claim Transfer and Name Change]]

@@ -15,11 +15,12 @@ In the overworld, monsters can be from level 1 to level 32(inclusive). At the pl
 Similarly, in the nether, monsters can be from level 17 to level 64(inclusive). At the players' nether spawn point, monsters can be from level 17 to 32. With each 128 blocks that a monster's spawn point is away from the players' nether spawn point, 1 level is added to the maximum potential level until it reaches level 64.
 
 ## Killing
-Monsters can be killed in any way that monsters can be killed in vanilla Minecraft. However, BitQuest only gives out loot or changes a player's level when a monster is killed with a melee attack.
 
 When a monster's level is higher, it's harder to kill.
 
-## Loot
-Each time a player kills a monster, there is a 10% chance of getting loot. The amount of bits you get from a loot drop is a random amount from 1 to the killed monster's level(inclusive). Keep in mind that reward bits are only given if there are enough funds in the loot wallet.
+## Killing Monsters for Loot
+Monsters can be killed in any way that monsters can be killed in vanilla Minecraft. However, BitQuest only gives out loot or changes a player's level when a monster is killed with a melee attack.
+
+Each time a player kills a monster with a melee attack, there is a 10% chance of getting loot. The amount of bits you get from a loot drop is a random amount from 1 to the killed monster's level(inclusive). Keep in mind that reward bits are only given if there are enough funds in the loot wallet.
 
 The loot wallet gets its funds from villager purchases or donations only, so if it is empty, there is no-chance of receiving a reward. If you get bits, considering patronizing villagers (Buy Local!) to ensure that the loot wallet is funded.

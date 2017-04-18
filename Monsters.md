@@ -5,7 +5,9 @@ Entities that are considered monsters include [Blazes](http://minecraft.gamepedi
 ## Spawning
 Monsters spawn in the [overworld](http://minecraft.gamepedia.com/The_Overworld) and the [nether](http://minecraft.gamepedia.com/The_Nether). Although, monsters will not spawn on claimed land. To mitigate monster farms, monsters won't be spawned by [monster spawners](http://minecraft.gamepedia.com/Monster_Spawner) either.
 
-Armor & Potion Effects
+When a monster is spawned, it's randomly given the [absorption](), [damage resistance](), [fire resistance](), [increase damage](), [jump](), [regeneration](), and [speed]() potion effects. For each effect, a random number from 0 to 128(inclusive) is chosen, then the effect is applied to the monster if the random number is lower than the monster's level. Every potion effect that is applied to a monster has an amplifier of 2(needs investigation) and is, in theory, infinite.
+
+They're also randomly given armor items.
 
 ## Monster Levels
 The level of a spawned monster depends on the distance between the monster's spawn location of the and the players' spawn location.

@@ -6,6 +6,12 @@ To get started, you can take a look at the [[Welcome tutorial]]. For more inform
 
 ## The BitQuest Community
 
+BitQuest started as an experiment of what creating a game with an economy based off a real currency could do. Of course, at the center of any economy is the community, and BitQuest has created an interesting one.
+
+The easiest way to get involved is to join BitQuest's server via [Minecraft 1.11.2]() with the address, `play.bitquest.co`
+
+You can also [join BitQuest's Discord server]() to get the latest community news and talk to other BitQuest players.
+
 ## BitQuest Mechanics
 * [[The BitQuest Bitcoin Wallet]]
 * [[Owning Land]]

@@ -2,13 +2,13 @@ Welcome to the Github BitQuest wiki!
 
 Here, you can learn all about BitQuest, the first Minecraft server with a Bitcoin-denominated economy. Please remember that this server is still under development, so check this wiki frequently to stay up-to-date with changing mechanics.
 
-To get started, you can take a look at the [[getting started]] page. For more information about BitQuest's community, mechanics, and development, read the following:
+To get started, you can take a look at the [[Basics of BitQuest]] page. For more information about BitQuest's community, mechanics, and development, read the following:
 
 ## The BitQuest Community
 
 BitQuest started as an experiment of what creating a game with an economy based off a real currency could do. Of course, at the center of any economy is the community, and BitQuest has created an interesting one.
 
-The easiest way to get involved is to join BitQuest's server via [Minecraft 1.11.2]() with the address, `play.bitquest.co`
+The easiest way to get involved is to join BitQuest's server via [Minecraft 1.11.2](https://minecraft.net/en-us/download/) with the address, `play.bitquest.co`
 
 You can also [join BitQuest's Discord server]() to get the latest community news and talk to other BitQuest players.
 

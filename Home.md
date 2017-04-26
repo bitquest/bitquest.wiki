@@ -13,7 +13,7 @@ The easiest way to get involved is to join BitQuest's server via [Minecraft 1.11
 You can also [join BitQuest's Discord server]() to get the latest community news and talk to other BitQuest players.
 
 ## BitQuest Mechanics
-* [[The BitQuest Bitcoin Wallet]]
+* [[Your In-Game Bitcoin Wallet]]
 * [[Claiming Land]]
 * [[The Market]]
 * [[Monsters]]

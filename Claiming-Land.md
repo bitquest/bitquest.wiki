@@ -1,4 +1,4 @@
-In BitQuest, [chunks](http://minecraft.gamepedia.com/Chunk)("plots" that consist of16x16 blocks) are sold at 200 bits each. Unlike [[buying in the market|The Market]], bits spent on claiming land are considered donations, and they're spent towards server expenses.
+In BitQuest, [chunks](http://minecraft.gamepedia.com/Chunk)("plots" that are 16x16 blocks) are sold at 200 bits each. Unlike [[buying in the market|The Market]], bits spent on claiming land are considered donations, and they're spent towards server expenses.
 
 To claim a chunk, you must place a sign in the desired chunk, surrounding the desired name of the plot with a caret(^) as shown here:
 

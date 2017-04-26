@@ -1,12 +1,12 @@
-In BitQuest, [chunks](http://minecraft.gamepedia.com/Chunk)(16x16 block "plots") are sold at 200 bits each. Unlike [[buying in the market|The Market]], bits spent on claiming land are considered donations, and they're spent towards server expenses.
+In BitQuest, [chunks](http://minecraft.gamepedia.com/Chunk)("plots" that consist of16x16 blocks) are sold at 200 bits each. Unlike [[buying in the market|The Market]], bits spent on claiming land are considered donations, and they're spent towards server expenses.
 
-Land claims are 16x16 blocks of land you must plant a sign, with the ^ symbol, a name of this new place and another ^ symbol, like shown here:
+To claim a chunk, you must place a sign in the desired chunk, surrounding the desired name of the plot with a caret(^) as shown here:
 
 ![this place is now part of the great empire of explodia](http://i.giphy.com/3o6EhMIYvbn07cBK8w.gif)
 
-Please note: This chunk of land is aligned with the chunks with land generation. The sign will claim land in the chunk specified in the F3 menu (Or F3 and FN on some computers) and not 16x16 with the sign in the middle.
+Please note: Plots are aligned in a grid with chunks, they aren't aligned around the sign. To see the grid in-game, press F3 + G (Or FN + F3 + G on some computers).
 
-You can also claim land via command with:
+You can also claim land via commands:
 ```
-/land claim <desired name for land>
+/land claim <desired plot name>
 ```

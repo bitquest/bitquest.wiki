@@ -14,7 +14,7 @@ You can also [join BitQuest's Discord server]() to get the latest community news
 
 ## BitQuest Mechanics
 * [[The BitQuest Bitcoin Wallet]]
-* [[Owning Land]]
+* [[Claiming Land]]
 * [[The Market]]
 * [[Monsters]]
 * [[Levels and Experience]]

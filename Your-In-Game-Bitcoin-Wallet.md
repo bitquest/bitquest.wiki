@@ -2,7 +2,7 @@ Every BitQuest wallet is an [[HD Bitcoin Wallet]] address. You can see your bala
 
 You can deposit Bitcoin in the address shown when you join the server, and it will, after several minutes of processing, show the deposited Bitcoin in your balance. You can spend that money buying items at [[the market|The Market]], [[ claiming land|Claiming Land]], or making a transfer.
 
-In BitQuest, Bitcoin is measured in Bits, that's 1,000,000 of a Bitcoin (1BTC)
+In BitQuest, Bitcoin is measured in Bits, that's 1/1,000,000th of a Bitcoin (1BTC)
 
 /transfer command
 ------------------

@@ -12,4 +12,5 @@ You can also claim land via commands:
 ```
 /land claim <desired plot name>
 ```
+*Note* Command claims do not support spaces
 # Land Permissions

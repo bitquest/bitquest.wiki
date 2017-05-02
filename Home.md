@@ -12,7 +12,7 @@ The easiest way to get involved is to join BitQuest's server via [Minecraft 1.11
 
 You can also [join BitQuest's Discord server](https://discord.gg/UA7Ca9X) to get the latest community news and talk to other BitQuest players.
 
-Keep in mind, BitQuest doesn't filter it's chat, so topics and language can be explicit. BitQuest isn't considered a family-friendly Minecraft server.
+Keep in mind, BitQuest doesn't filter it's chat, so topics and language can be explicit. BitQuest isn't considered a family-friendly Minecraft server. (at least for now)
 
 ## BitQuest Mechanics
 * [[Your In-Game Bitcoin Wallet]]

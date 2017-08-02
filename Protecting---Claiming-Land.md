@@ -1,5 +1,4 @@
-# Protecting Land
-# Claiming Land
+# Protecting / Claiming Land
 In BitQuest, [chunks](http://minecraft.gamepedia.com/Chunk) ("plots" that are 16x16 blocks) are sold at 100 bits each. (Worth about 25 cents at the time of writing) Unlike [[buying in the market|The Market]], bits spent on claiming land are considered donations, and they're spent towards server expenses.
 
 To claim a chunk, you must place a sign in the desired chunk, surrounding the desired name of the plot with a caret(^) as shown here:
@@ -14,3 +13,9 @@ You can also claim land via commands:
 ```
 *Note* Command claims do not support spaces
 # Land Permissions
+
+Once you have claimed a chunk, you can choose who is able to edit it.  Your land can be public, private, or it can be edited within your clan.
+
+```
+/land permission [public,private,clan]
+```

@@ -5,6 +5,8 @@ To claim a chunk, you must place a sign in the desired chunk, surrounding the de
 
 ![this place is now part of the great empire of explodia](http://i.giphy.com/3o6EhMIYvbn07cBK8w.gif)
 
+If your desired name is too long to fit in one line of the sign, you may use multiple lines.  Make sure to put the caret at the start and end of the name of your chunk, not at the start and end of the line.
+
 Please note: Plots are aligned in a grid with chunks, they aren't aligned around the sign. To see the grid in-game, press F3 + G (Or FN + F3 + G on some computers).
 
 You can also claim land via commands:

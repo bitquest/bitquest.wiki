@@ -15,7 +15,7 @@ To transfer to other people in game you would type /transfer <the amount in bits
 
 **How do I purchase land?**
 
-You will need to have 200 bits in your in game wallet.  Each 200 bit purchase buys one chunk which is a 16 by 16 square.  You can see where one chunk begins and another ends by pressing F3 and looking at the last three numbers in the Chunk category.  When you have decided which chunk you want place a sign anywhere on that chunk with ^Name you want^
+You will need to have 200 bits in your in game wallet.  Each 100 bit purchase buys one chunk which is a 16 by 16 square.  You can see where a chunk is by pressing f3 + g or fn + f3 + g on laptop.  When you have decided which chunk you want place a sign anywhere on that chunk with ^Name you want^
 
 **Why can’t I sell stuff to villagers?**
 

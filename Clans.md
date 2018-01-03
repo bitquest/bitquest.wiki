@@ -35,4 +35,4 @@ Leave your clan
 ```
 /clan leave
 ```
-You leave your current clan and free to join/create another one.
+You leave your current clan and are free to join/create another one.

@@ -6,7 +6,7 @@ To emote type /me followed by what you’re doing.
 To speak privately with another player the command is /tell <playername> <message>.  For example to privately say hello to me you’d type /tell SatoshiSpinster Hello.
 A handy shortcut to names in game: if the person you’re referencing is online when you type the first few letters of their name and then the tab key it should auto-populate the name.  For example if you were going to say hello to me privately you could just type /tell sat [press the tab key] Hello.
 
-**How do I get BTC? **
+**How do I get BTC?**
 
 Kill mobs.  If there is loot in the loot wallet and you get lucky (it’s a rare drop) you’ll get a drop.
 You can also get BTC in game by transferring it in or trading with other players.

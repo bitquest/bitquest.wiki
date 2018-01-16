@@ -9,7 +9,7 @@ When a monster is spawned, it's randomly given the [levitation](), [absorption](
 
 They're also randomly given armor items.
 
-##Creeper Buffs
+## Creeper Buffs
 When a creeper spawns with a effect it will drop the effect when it explodes. It will leave potion effect on the floor for a short amount of time and if you walk in to that you will get infinity lasting potion effect. You will keep this effect until you die or drink a bucket of milk. So always keep a bucket of milk on you or stay away from levitation creepers.
 
 ## Monster Levels

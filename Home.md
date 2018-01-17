@@ -24,4 +24,4 @@ Keep in mind, BitQuest doesn't filter it's chat, so topics and language can be e
 * [[Claim Transfer and Name Change]]
 
 ## BitQuest Development
-* [[Setting up a development environment with ubuntu & intelliJ]]
+[Setting up a development environment with ubuntu & intelliJ](https://github.com/bitquest/bitquest/wiki/Setting-up-a-development-environment-with-ubuntu-&-intelliJ)

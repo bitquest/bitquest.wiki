@@ -8,7 +8,7 @@ When you join the server, a [Bitcoin wallet](The-BitQuest-Bitcoin-Wallet) is cre
 When you first start, your wallet balance will be zero.  You can fund your wallet from an external source (such as CoinBase, or another Bitcoin wallet), get bits as a reward for killing monsters, or through trading with other players.
 
 ##### External Wallet
-If you have existing Bitcoin, funding from an external source is probably the quickest method.  That said, keep in mind that the game operates using fractions of Bitcoins.   The standard price of a plot of land is 200 bits (0.0002 BTC) which, at the time of writing (July 26, 2016), is about $0.13 USD.
+If you have existing Bitcoin, funding from an external source is probably the quickest method.  That said, keep in mind that the game operates using fractions of Bitcoins.   The standard price of a plot of land is 100 bits (0.0001 BTC) which, at the time of writing (October 7, 2018), is about $0.65 USD.
 
 ##### Monster Kill Rewards
 Killing monsters is another method of earning bits. Each time you kill a monster, there is a 10% chance of getting loot. The amount of bits you get from a loot drop is a random amount between 1 and the killed monster's level(inclusive). Keep in mind that reward bits are only given if there are enough funds in the loot wallet.
